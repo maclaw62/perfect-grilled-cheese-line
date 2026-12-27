@@ -14,7 +14,7 @@ def main() -> None:
         os.makedirs(folder, exist_ok=True)
         with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8") as fh:
             fh.write(LINE + "\n")
-    print(LINE)  # two cheeses, one delicious hostage situation
+    print(LINE)  # low heat, long stretch, zero regrets
 
 
 if __name__ == "__main__":
